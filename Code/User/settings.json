@@ -1,0 +1,125 @@
+{
+    "workbench.colorTheme": "Dracula Theme",
+    "terminal.integrated.defaultProfile.linux": "fish",
+    "editor.minimap.enabled": false,
+    "[markdown]": {
+        "editor.wordWrap": "on",
+        "editor.wordWrapColumn": 80,
+        "editor.wordWrapOverride1": "off",
+        "editor.wordWrapOverride2": "off",
+        "editor.defaultColorDecorators": "never",
+        "files.autoSave": "afterDelay"
+    },
+    "[plaintext]": {
+        "editor.wordWrapColumn": 80,
+        "files.autoSave": "afterDelay",
+        "editor.minimap.enabled": false
+    },
+    "[python]": {
+        "diffEditor.ignoreTrimWhitespace": false,
+        "editor.defaultColorDecorators": "never",
+        "editor.formatOnType": false,
+        "editor.wordBasedSuggestions": "off",
+        "files.autoSave": "afterDelay",
+    },
+    "[latex]": {
+        "editor.defaultFormatter": "James-Yu.latex-workshop",
+        "editor.wordWrap": "on",
+        "editor.wrappingIndent": "indent",
+        "files.autoSave": "onWindowChange"
+    },
+    "[bibtex]": {
+        "files.autoSave": "afterDelay"
+    },
+    "explorer.confirmDelete": false,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "always"
+    },
+    "workbench.settings.applyToAllProfiles": [
+
+
+
+
+
+    ],
+    // Treat new files (before first save) as LaTeX files.
+    "files.defaultLanguage": "latex",
+    // Treat LaTeX package (.sty) and class (.cls) files as LaTeX files.
+    "files.associations": {
+        "*.sty": "latex",
+        "*.cls": "latex"
+    },
+    // Hide the following file types from the VS Code folder list.
+    "files.exclude": {
+        "**/*.4ct": true,
+        "**/*.4tc": true,
+        "**/*.fdb_latexmk": true,
+        "**/*.idv": true,
+        "**/*.lg": true,
+        "**/*.lof": true,
+        "**/*.synctex.gz": true,
+        "**/*.synctex(busy)": true,
+        "**/*.tmp": true,
+        "**/*.xref": true,
+        "**/*.fls": true,
+        "**/*.loc": true,
+        "**/*.run.xml": true,
+        "**/*.soc": true,
+        "**/*.snm": true,
+        "**/*.blg": true,
+        "**/*-SAVE-ERROR": true
+    },
+    "latex-workshop.latex.autoBuild.cleanAndRetry.enabled": false,
+    "latex-workshop.latex.clean.subfolder.enabled": true,
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
+
+    "latex-workshop.message.badbox.show": "none",
+
+    "latex-workshop.view.pdf.color.dark.backgroundColor": "#2F3A4C",
+    "latex-workshop.view.pdf.color.light.backgroundColor": "#282a36",
+    "latex-workshop.view.pdf.color.dark.pageBorderColor": "#2F3A4C",
+    "latex-workshop.view.pdf.color.light.pageBorderColor": "#282a36",
+
+    "pasteImage.insertPattern": "\\begin{center}\n\t\t\\includegraphics[width=\\linewidth]{pasted-images/${imageFileName}}\n\t\\end{center}",
+    "pasteImage.filePathConfirmInputBoxMode": "onlyName",
+    "pasteImage.encodePath": "none",
+    "pasteImage.basePath": "${currentFileDir}",
+    "pasteImage.showFilePathConfirmInputBox": true,
+    "pasteImage.defaultName": "${currentFileNameWithoutExt}-HH-mm-ss",
+    "pasteImage.path": "${currentFileDir}/Figures",
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.pdf": "latex-workshop-pdf-hook",
+        "*.so": "default"
+    },
+    "harper.dialect": "Australian",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "explorer.confirmDragAndDrop": false,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "chat.agent.maxRequests": 30,
+    "explorer.confirmPasteNative": false,
+    "chat.viewSessions.orientation": "stacked",
+    "chat.tools.urls.autoApprove": {
+        "https://raw.githubusercontent.com": {
+            "approveRequest": false,
+            "approveResponse": true
+        }
+    },
+    "security.workspace.trust.untrustedFiles": "open",
+    "latex-workshop.latex.tools": [
+      {
+        "name": "latexmk",
+        "command": "latexmk",
+        "args": [
+          "-pdf",
+          "-interaction=nonstopmode",
+          "-synctex=1",
+          "-outdir=out",
+          "-cd",
+          "%DOC%"
+        ]
+      }
+    ]
+    
+}
