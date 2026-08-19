@@ -31,3 +31,7 @@
 
 !yazi/
 !yazi/**
+
+!Code/
+!Code/User/settings.json
+!Code/User/snippets/latex.json
