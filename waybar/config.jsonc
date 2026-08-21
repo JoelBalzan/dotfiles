@@ -14,18 +14,18 @@
         "mpris"
     ],
 
-    "modules-center": [
-        "hyprland/window"
-    ],
+    //"modules-center": [
+        //"hyprland/window"
+    //],
 
     "modules-right": [
-        "hyprland/scratchpad",
+        //"hyprland/scratchpad",
         "disk#ssd",
         "memory",
         "network",
         "pulseaudio",
         "clock",
-        "custom/weather",
+        //"custom/weather",
         "battery"
     ],
 
@@ -233,7 +233,7 @@
         "format-plugged": "{capacity}% <span foreground='#50fa7b'>{icon}</span>",
         "format-warning": "{capacity}% <span foreground='#f1fa8c'>{icon}</span>",
         "format-critical": "{capacity}% <span foreground='#ff5555'>{icon}</span>",
-
+        
         "format-icons": [
             "󰂎",
             "󰁺",
@@ -246,6 +246,7 @@
             "󰂁",
             "󰂂",
             "󰁹"
-        ]
+        ],
+        "tooltip": false
     }
 }

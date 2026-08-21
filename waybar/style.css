@@ -47,6 +47,7 @@ button:hover {
     padding: 0 6px;
     background-color: @mantle;
     color: @text;
+    font-weight: bold;
 }
 
 #workspaces button:hover {
